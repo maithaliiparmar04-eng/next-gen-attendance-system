@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | NEXT-GEN ATTENDANCE</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="brand-panel">
+      <div class="brand-mark"><span class="brand-icon">N</span><span>NEXT-GEN<br><strong>ATTENDANCE</strong></span></div>
+      <p class="eyebrow">SMART CAMPUS · SMARTER FUTURE</p>
+      <h1>Attendance,<br><span>Reimagined.</span></h1>
+      <p class="brand-description">A smarter way to manage attendance. Simple, reliable and designed for the next generation of education.</p>
+      <ul class="feature-list"><li><span>✓</span> Smart attendance management</li><li><span>✓</span> Role-based access</li><li><span>✓</span> Clear attendance insights</li></ul>
+      <div class="brand-footer">SMART CAMPUS MANAGEMENT SYSTEM</div>
+    </section>
+    <section class="login-panel">
+      <div class="login-card">
+        <div class="mobile-brand brand-mark"><span class="brand-icon">N</span><span>NEXT-GEN<br><strong>ATTENDANCE</strong></span></div>
+        <p class="eyebrow">WELCOME BACK</p><h2>Sign in to your account</h2><p class="muted">Enter your assigned username and password to continue.</p>
+        <form id="loginForm" class="form-stack">
+          <label for="username">Username</label><input id="username" name="username" autocomplete="username" placeholder="Enter your username" required>
+          <label for="password">Password</label><div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" id="togglePassword" class="password-toggle" aria-label="Show password">Show</button></div>
+          <p id="loginError" class="error-message" role="alert" hidden>Invalid username or password.</p>
+          <button class="btn btn-primary btn-full" type="submit">Login <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="login-note"><span class="lock-icon">▣</span> Demo access for your campus workspace</p>
+      </div>
+      <p class="page-footnote">NEXT-GEN ATTENDANCE · SMART CAMPUS MANAGEMENT</p>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body></html>
